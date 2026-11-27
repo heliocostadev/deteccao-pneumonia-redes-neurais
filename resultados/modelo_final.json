@@ -1,0 +1,15 @@
+{
+  "rede": "cnn",
+  "experimento": "E1",
+  "descricao": "Configuração inicial (notebook 02)",
+  "arquivo_modelo": "cnn_do_zero.keras",
+  "tamanho_entrada": 128,
+  "limiar_validacao": 0.35,
+  "config": {
+    "taxa": 0.001,
+    "dropout": 0.5,
+    "epocas": 30,
+    "paciencia": 5
+  },
+  "acuracia_balanceada_validacao": 0.9613126079447323
+}

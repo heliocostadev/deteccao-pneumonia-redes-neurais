@@ -1,0 +1,14 @@
+# dados baixados e processados (2,7 GB; o notebook 01 baixa e regenera tudo)
+dados/
+
+# arquivos internos de planejamento do grupo
+N3 - TAREFAS.txt
+guia_trabalho_final_aprendizagem_maquinas.*
+
+# cópia organizada para envio no Classroom (duplicaria arquivos do repositório)
+entregas/Entregas N3/
+
+__pycache__/
+.ipynb_checkpoints/
+.claude/
+~$*
